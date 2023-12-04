@@ -1,0 +1,1 @@
+This section will help you to add a new game to the list of supported games (rom hack or other generations)

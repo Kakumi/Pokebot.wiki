@@ -1,1 +1,0 @@
-This section will help you to support a specific game
