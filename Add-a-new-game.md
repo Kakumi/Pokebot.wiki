@@ -13,7 +13,12 @@ Read [this guide](https://github.com/Kakumi/Pokebot/wiki/Symbols-and-Addresses) 
 # Step 4: Add games information
 Inside `app.config` you should add a new `Generations` section and new `Versions`. Generations is used to define contains of a version like pokemons, moves, caracters, items, ... Versions is used to define which ROM can be load and support by the tool and some parameters for bots to works.
 
-# Step 5: Final & Tests
+# Step 5: Add your version
+When everything looks good you have now to add your game so it can be detected by the tool. Inside `VersionCode` enumeration you must add the code specific in the `app.config` of your version.
+
+Then in `VersionFactory` add your game in the switch statement with your reader and your runner.
+
+# Step 6: Final & Tests
 When you did all these steps, you should now be able to try it out. If symbols are correctly loaded you shouldn't even have fatal errors. If you have invalid data, then it's very likely that the addresses are invalid. If everything is working you can create a pull request and someone will review your code ! 
 
 Thank you for helping Pokebot develop! 🥳 
