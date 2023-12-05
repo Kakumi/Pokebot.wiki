@@ -33,7 +33,7 @@ Here is an example from starter bot:
             //Then return true when the starter is selected
             if (starter != null && GameVersion.Runner.ExecuteStarter(starter.PositionIndex))
             {
-                //Now check if the pokemon a our selection criteria
+                //Now check if the pokemon has our selection criteria
                 var pokemon = GameVersion.Memory.GetParty()[0];
                 PokemonEncountered?.Invoke(pokemon);
                 if (Control.FilterPanel.Comparator.Compare(pokemon))
