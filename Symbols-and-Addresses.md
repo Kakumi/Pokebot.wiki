@@ -24,6 +24,7 @@ Run the code in debug mode and the debug window should appear. You'll have acces
 If you find value in 0x03xx address, check the difference between `en (original file)` and your language. In most case the difference is 16 decimal. You just need to add 16 to every addresses you need.
 
 Here's a list of addresses that can cause problems and how to find the correct address, be aware that some of the symbols below may not exist in the chosen game, in which case ignore them:
+* #gMain ; tips - this address is quite complicated to find. You can try to find all adresses that have the first 4 bytes don't move and the 4 next moves when you open / close your bag (from the map). In Fire Red I search for all addresses that changes when I open the bag. The changes must be 3 when you open and 3 when you close. When you find this address check if the prvevious one (-4 bytes) change or not. If it doesn't, you find it.
 * #CB2_Overworld ; tips - be on the map (ouside) and select gMain, size 4 and offset 4 and click 'reverse addr'. Address will be show
 * #CB2_StarterChoose ; tips - be in the starter bag and select gMain, size 4 and offset 4 and click 'reverse addr'. Address will be show
 * #BattleMainCB2 ; tips - be in battle and select gMain, size 4 and offset 4 and click 'reverse addr'. Address will be show
