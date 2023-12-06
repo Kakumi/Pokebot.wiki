@@ -20,6 +20,7 @@ Some information about methods & properties:
 * Stop is the method that set enabled to false.
 * Execute is the method called every frame or every delay (depends of the UseDelay method). Generally, this method call the runner.
 * GetPanel must return a UserControl (that's the interface use inside the tool window) - created at step 1
+* UpdateUI is the method used to update panel if necessary (be aware that can cause the bot to slowdown)
 
 Execute method generally get and control elements and parameters. Then it send everything to the runner and the runner execute the action and return false if it's not finished (like the player is still moving or in action) and return true when the bot should start checking if it can stop or not.
 Here is an example from starter bot:
