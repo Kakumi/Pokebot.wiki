@@ -28,6 +28,7 @@ Here's a list of addresses that can cause problems and how to find the correct a
 * #CB2_Overworld ; tips - be on the map (ouside) and select gMain, size 4 and offset 4 and click 'reverse addr'. Address will be show
 * #CB2_StarterChoose ; tips - be in the starter bag and select gMain, size 4 and offset 4 and click 'reverse addr'. Address will be show
 * #BattleMainCB2 ; tips - be in battle and select gMain, size 4 and offset 4 and click 'reverse addr'. Address will be show
+* #CB2_NamingScreen ; tips - open pokemon naming screen and select gMain, size 4 and offset 4 and click 'reverse addr'. Address will be show
 * #Task_Fishing ; tips - fish and check tasks tab
 * #Task_HandleStarterChooseInput ; tips - use tasks tab and open starter bag, the number is the address in decimal
 * #Task_HandleConfirmStarterInput ; tips - use tasks tab and open starter bag and select a starter, the number is the address in decimal
