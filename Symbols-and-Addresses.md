@@ -23,7 +23,9 @@ Run the code in debug mode and the debug window should appear. You'll have acces
 
 If you find value in 0x03xx address, check the difference between `en (original file)` and your language. In most case the difference is 16 decimal. You just need to add 16 to every addresses you need.
 
-Here's a list of addresses that can cause problems and how to find the correct address, be aware that some of the symbols below may not exist in the chosen game, in which case ignore them:
+Here's a list of addresses that is used in this tool and can cause problems and how to find the correct address:
+
+_be aware that some of the symbols below may not exist in the chosen game, in which case ignore them_
 
 | Symbol Name                    | Mandatory | Games                                   | Description                                                                       | How to find                                                                                                                                                                                                                                                                                                                                                                                                                                |
 |--------------------------------|-----------|-----------------------------------------|-----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
